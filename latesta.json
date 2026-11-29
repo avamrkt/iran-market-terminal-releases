@@ -1,11 +1,11 @@
 {
-  "versionCode": 14900,
-  "versionName": "1.49.0",
+  "versionCode": 15005,
+  "versionName": "1.50.5",
   "mandatory": false,
-  "notes": "ثبت سریال 4 بخشی برای کاربران جدید و امکان تغییر سریال قدیمی با جدید",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.49.0/app-release.apk",
-  "sha256": "0F8F9213DF1467141B2F03EFF493111382E8BA54C1B9B1E40D50F6F7B9FC70BB",
-  "sizeBytes": 3972503,
+  "notes": "رفع باگ و اضافه شدن دو بخش جدید به بازار آپشن بخش نبض بازار",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.5/app-release.apk",
+  "sha256": "0f8f9213df1467141b2f03eff493111382e8ba54c1b9b1e40d50f6f7b9fc70bb",
+  "sizeBytes": 3988887,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
