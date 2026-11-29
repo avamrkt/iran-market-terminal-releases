@@ -5,7 +5,7 @@
   "notes": "رفع باگ و اضافه شدن دو بخش جدید به بازار آپشن بخش نبض بازار",
   "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.5/app-release.apk",
   "sha256": "0f8f9213df1467141b2f03eff493111382e8ba54c1b9b1e40d50f6f7b9fc70bb",
-  "sizeBytes": 3988887,
+  "sizeBytes":3988887,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
