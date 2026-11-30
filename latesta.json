@@ -1,7 +1,7 @@
 {
   "versionCode": 15011,
   "versionName": "1.50.11",
-  "mandatory": true,
+  "mandatory": false,
   "notes": "رفع باگ وشبیه تر شدن وضعیت پورتفو مجازی به معاملات واقعی",
   "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.11/app-release.apk",
   "sha256": "E9261D143BEF127D319D5983D62A94105A656C92F689CB34905EEC76227B1EC3",
