@@ -1,10 +1,10 @@
 {
-  "versionCode": 15005,
-  "versionName": "1.50.5",
-  "mandatory": false,
-  "notes": "رفع باگ و اضافه شدن دو بخش جدید به بازار آپشن بخش نبض بازار",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.5/app-release.apk",
-  "sha256": "5ca153e1b2b99fa2fd59980ccbc70d378a5b9fd633f2c32495caa0bcd9a64766",
+  "versionCode": 15010,
+  "versionName": "1.50.10",
+  "mandatory": true,
+  "notes": "رفع باگ وشبیه تر شدن وضعیت پورتفو مجازی به معاملات واقعی",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.10/app-release.apk",
+  "sha256": "B7143BB47CABA38BF074C3CE4F5696D675DE5ECCC50A10C4CE9ADE0AC30D439D",
   "sizeBytes":3988887,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
