@@ -5,7 +5,7 @@
   "notes": "رفع باگ وشبیه تر شدن وضعیت پورتفو مجازی به معاملات واقعی",
   "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.10/app-release.apk",
   "sha256": "B7143BB47CABA38BF074C3CE4F5696D675DE5ECCC50A10C4CE9ADE0AC30D439D",
-  "sizeBytes":3988887,
+  "sizeBytes":4005267,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
