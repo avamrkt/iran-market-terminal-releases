@@ -1,10 +1,10 @@
 {
-  "versionCode": 15011,
-  "versionName": "1.50.11",
+  "versionCode": 15014,
+  "versionName": "1.50.14",
   "mandatory": false,
-  "notes": "رفع باگ وشبیه تر شدن وضعیت پورتفو مجازی به معاملات واقعی",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.11/app-release.apk",
-  "sha256": "E9261D143BEF127D319D5983D62A94105A656C92F689CB34905EEC76227B1EC3",
+  "notes": "تغییرات جدی بخش اسکن عمیق بورس",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.14/app-release.apk",
+  "sha256": "E6663F7524D81473C22FE563B768CA3C87D4065248650AF770E09EC57427E08D",
   "sizeBytes":4005267,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
