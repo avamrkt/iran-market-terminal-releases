@@ -1,11 +1,11 @@
 {
-  "versionCode": 15014,
-  "versionName": "1.50.14",
+  "versionCode": 15016,
+  "versionName": "1.50.16",
   "mandatory": false,
-  "notes": "تغییرات جدی بخش اسکن عمیق بورس",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.14/app-release.apk",
-  "sha256": "E6663F7524D81473C22FE563B768CA3C87D4065248650AF770E09EC57427E08D",
-  "sizeBytes":4005267,
+  "notes": "اضافه شدن اسکنر تشخیص خودکار الگوهای کلاسیک",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.16/app-release.apk",
+  "sha256": "ADB2E3DACB9E2B538BB39BF09842CFD3070B56B963C0111F82DAC403DC47F8A9",
+  "sizeBytes":4087187,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
