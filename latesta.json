@@ -1,10 +1,10 @@
 {
-  "versionCode": 15016,
-  "versionName": "1.50.16",
+  "versionCode": 15017,
+  "versionName": "1.50.17",
   "mandatory": false,
-  "notes": "اضافه شدن اسکنر تشخیص خودکار الگوهای کلاسیک",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.16/app-release.apk",
-  "sha256": "ADB2E3DACB9E2B538BB39BF09842CFD3070B56B963C0111F82DAC403DC47F8A9",
+  "notes": "رفع باگ",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.17/app-release.apk",
+  "sha256": "D1E5558293B0ED049485452A629BEFEED978B2D701439538E85B0F0AAA604BF8",
   "sizeBytes":4087187,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
