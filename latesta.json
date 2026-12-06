@@ -1,11 +1,11 @@
 {
-  "versionCode": 15020,
-  "versionName": "1.50.20",
+  "versionCode": 15035,
+  "versionName": "1.50.35",
   "mandatory": false,
-  "notes": "بهبود فیلتر پیشرفته بورس . بهبود پورتفو مجازی و مکانیزم اضافه به پورتفو",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.20/app-release.apk",
-  "sha256": "1D28CB842A8A699006B529DC1C718E2ED70F19BE94E08D75073E5B0547010131",
-  "sizeBytes":4087187,
+  "notes": "بهبودبخش الگوها",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.35/app-release.apk",
+  "sha256": "BE72DEC6C3E9CFAC55FA999F9BA0E139C41F80A2B7743FCBB77C1E302BE305B1",
+  "sizeBytes":4136343,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
