@@ -1,11 +1,11 @@
 {
-  "versionCode": 15036,
-  "versionName": "1.50.36",
+  "versionCode": 15040,
+  "versionName": "1.50.40",
   "mandatory": false,
   "notes": "اضافه شدن بخش ict به اسکنرها",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.36/app-release.apk",
-  "sha256": "417ED558139347535ED2CAB168653365E4D7BEB99236195587B0CD6680548DF5",
-  "sizeBytes":4152723,
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.50.40/app-release.apk",
+  "sha256": "DBB43D7ED4F5471DAD8DA194D236BF965DBF90FE984F5A31FCB9907DF267C379",
+  "sizeBytes":4185491,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
