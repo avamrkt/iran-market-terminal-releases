@@ -1,11 +1,11 @@
 {
-  "versionCode": 16000,
-  "versionName": "1.60.0",
+  "versionCode": 17002,
+  "versionName": "1.70.2",
   "mandatory": false,
-  "notes": "افزوده شدن ابزار به نمودار ict و بهبود خوانش داده ها با حذف دیتای متنی",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.60.0/app-release.apk",
-  "sha256": "91478412D87EF1CF3BDBEE8ABA98591E264A948B4421AA755107DB99B2B172B7",
-  "sizeBytes":4234647,
+  "notes": "تغییر تم برنامه و انتخاب و ساخت تم",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.70.2/app-release.apk",
+  "sha256": "F9D27AEDA1026E60E2ABA60AD8E1C3C5F0A84EA7DCCD79684E105C4EBB46FCF2",
+  "sizeBytes":4234651,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
