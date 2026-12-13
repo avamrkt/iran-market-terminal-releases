@@ -1,11 +1,11 @@
 {
-  "versionCode": 17005,
-  "versionName": "1.70.5",
+  "versionCode": 18000,
+  "versionName": "1.80.0",
   "mandatory": false,
-  "notes": "تغییرات در اعلانها در دیده بان در بخش ict",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.70.5/app-release.apk",
-  "sha256": "00C851C418BCDADBE58EB5090BD3E7C09541030F3023B4AE74B616E06D34DEDB",
-  "sizeBytes":4267419,
+  "notes": "بهبود فیلتر پیشرفته بهبود نمایش تنظیمات بهبود بخش آپدیت و نوتیف نسخه جدید",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.80.0/app-release.apk",
+  "sha256": "6598E5BD8F7078D2C366C7BA3502C6F9A3BA562B98C1F674D46FF3A24B45876C",
+  "sizeBytes":4283803,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
