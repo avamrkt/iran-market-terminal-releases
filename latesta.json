@@ -1,10 +1,10 @@
 {
-  "versionCode": 18005,
-  "versionName": "1.80.5",
+  "versionCode": 18006,
+  "versionName": "1.80.6",
   "mandatory": false,
-  "notes": "کامل تر شدن بخش نمودار ای سی تب و ابزارها اون بهبود بخش الگوها با اضافه شدن چند الگوی جدید",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.80.5/app-release.apk",
-  "sha256": "6DF6F92F9558C86A45D21C2375A51E7BA92815836438060F9528DD03747A0C1D",
+  "notes": "کنترل ساعات بازار برای اعلان‌ها",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.80.6/app-release.apk",
+  "sha256": "3E4311E2FAAE8D8ECBCA2BDEC29F03430BAC34E8664A1D7883E3DA32912AD556",
   "sizeBytes":4316571,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
