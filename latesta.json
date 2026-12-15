@@ -1,10 +1,10 @@
 {
-  "versionCode": 18301,
-  "versionName": "1.83.1",
+  "versionCode": 18309,
+  "versionName": "1.83.9",
   "mandatory": false,
-  "notes": "اضافه شدن بخش نمودار تحلیلگر",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.83.1/app-release.apk",
-  "sha256": "042749113FAD2EB47C2A71C4E157824ED7E35E7DD0CAB96C012194A9A980A63A",
+  "notes": "بهبود وسیع نمودار تحلیلگر",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.83.9/app-release.apk",
+  "sha256": "AB0C23238D913361C247ADA54EF3D4908879653DF3211F1D7D4513C25B584014",
   "sizeBytes":4447643,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
