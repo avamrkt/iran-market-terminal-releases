@@ -1,11 +1,11 @@
 {
-  "versionCode": 18400,
-  "versionName": "1.84.0",
+  "versionCode": 18402,
+  "versionName": "1.84.2",
   "mandatory": false,
-  "notes": "بهبود وسیع نمودار تحلیلگر",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.84.0/app-release.apk",
-  "sha256": "0C24E3D515AF151361B65E0AC1633E2FE5200F0ED7A74F6D08D3E44485D20FCF",
-  "sizeBytes":4464047,
+  "notes": "بهبود نمودار تحلیلگر و بهبودبخش تشخیص الگو ",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.84.2/app-release.apk",
+  "sha256": "43D0FD546DB634CE228F9A4A7F23E9FD7C205038051AE7F6F1AF60DCFA23F36F",
+  "sizeBytes":4464099,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
