@@ -1,11 +1,11 @@
 {
-  "versionCode": 18405,
-  "versionName": "1.84.5",
-  "mandatory": false,
-  "notes": "به‌روزرسانی تحلیلگر نمودار",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.84.5/app-release.apk",
-  "sha256": "09EE1C2081F694344628E426B6A09AB9FD50219F6C308E9F018CABB918C93DED",
-  "sizeBytes":4464099,
+  "versionCode": 18406,
+  "versionName": "1.84.6",
+  "mandatory": true,
+  "notes": "افزایش ابزار و اندیکاتور بخش تحلیلگر و بهبود پورتفوی مجازی و بهبود بخش تشخیص الگو و تغییر برخی چیدمان ها",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.84.6/app-release.apk",
+  "sha256": "9926211210BD0E749358C316FC5091F8A17CFC0D2280BAB0EF641F6FBD2067F4",
+  "sizeBytes":4529635,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
