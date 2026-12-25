@@ -1,11 +1,11 @@
 {
-  "versionCode": 18406,
-  "versionName": "1.84.6",
-  "mandatory": true,
-  "notes": "افزایش ابزار و اندیکاتور بخش تحلیلگر و بهبود پورتفوی مجازی و بهبود بخش تشخیص الگو و تغییر برخی چیدمان ها",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.84.6/app-release.apk",
-  "sha256": "9926211210BD0E749358C316FC5091F8A17CFC0D2280BAB0EF641F6FBD2067F4",
-  "sizeBytes":4529635,
+  "versionCode": 18407,
+  "versionName": "1.84.7",
+  "mandatory": false,
+  "notes": "تم های جدید به همراه تغییر ظاهر منوهای بخش آپشن",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.84.7/app-release.apk",
+  "sha256": "B3FC38C3B3C9CE681C478EABDA19F44E5AF0072586C7AF05CEC76A698CF3969D",
+  "sizeBytes":4546067,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
