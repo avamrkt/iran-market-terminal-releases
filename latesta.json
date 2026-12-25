@@ -1,11 +1,17 @@
 {
-  "versionCode": 18407,
-  "versionName": "1.84.7",
+  "versionCode": 18504,
+  "versionName": "1.85.4",
   "mandatory": false,
-  "notes": "تم های جدید به همراه تغییر ظاهر منوهای بخش آپشن",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.84.7/app-release.apk",
-  "sha256": "B3FC38C3B3C9CE681C478EABDA19F44E5AF0072586C7AF05CEC76A698CF3969D",
-  "sizeBytes":4546067,
+  "notes": "عملکرد میزکارها و کتابخانه استراتژی
+
+• داشبورد نوسان (IV و HV)
+
+• فرمول‌ساز و محاسبات مرتبط
+
+• آرشیو داده‌های روزانه و رفع چند مورد گزارش‌شده",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.85.4/app-release.apk",
+  "sha256": "D2B3850F7304A8196F451C024930E65B7C8130935D1C0D109C5F6EB0E4EAB82F",
+  "sizeBytes":4578835,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
