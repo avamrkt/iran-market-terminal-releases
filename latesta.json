@@ -1,11 +1,11 @@
 {
-  "versionCode": 18504,
-  "versionName": "1.85.4",
+  "versionCode": 18505,
+  "versionName": "1.85.5",
   "mandatory": false,
-  "notes": "آپدیت اختیاری\n• میزکارها و کتابخانه استراتژی\n• داشبورد نوسان (IV و HV)\n• فرمول‌ساز و آرشیو روزانه",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.85.4/app-release.apk",
-  "sha256": "D2B3850F7304A8196F451C024930E65B7C8130935D1C0D109C5F6EB0E4EAB82F",
-  "sizeBytes": 4578835,
+  "notes": "باز طراحی کامل بخش میزکار آپشن",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.85.5/app-release.apk",
+  "sha256": "5918CD2CDE4D8322BA7084BFEB12CADED5D2851BBFE2274E5B87D38735A76B5E",
+  "sizeBytes": 4611603,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
