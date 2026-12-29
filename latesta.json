@@ -1,11 +1,11 @@
 {
-  "versionCode": 18508,
-  "versionName": "1.85.8",
+  "versionCode": 18509,
+  "versionName": "1.85.9",
   "mandatory": false,
-  "notes": "تغییرات در بخش آربیتراژ و پیشنهاد سود و تحلیلگر",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.85.8/app-release.apk",
-  "sha256": "82E49EA3F485D19E03FC7DC29BEA7B27B8563EB5E2854B08240974744C35FDCA",
-  "sizeBytes": 4742671,
+  "notes": "اتصال رول هوشمند به پورتفو مجازی و بهبود رول هوشمند",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.85.9/app-release.apk",
+  "sha256": "396E179B9E7490664603DFFB1C4B0CC349E60289AD5C50A47547B5A0EE093F10",
+  "sizeBytes": 4775443,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
