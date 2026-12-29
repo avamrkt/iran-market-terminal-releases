@@ -1,11 +1,11 @@
 {
-  "versionCode": 18506,
-  "versionName": "1.85.6",
+  "versionCode": 18508,
+  "versionName": "1.85.8",
   "mandatory": false,
-  "notes": "تغییرات در بخش صندوق ها و تحلیلگر",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.85.6/app-release.apk",
-  "sha256": "BEC7030214ABA3CECA3B2C0D2500E37FB06CB9F38F65AEE0ECEC233E515B4CB1",
-  "sizeBytes": 4660755,
+  "notes": "تغییرات در بخش آربیتراژ و پیشنهاد سود و تحلیلگر",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.85.8/app-release.apk",
+  "sha256": "82E49EA3F485D19E03FC7DC29BEA7B27B8563EB5E2854B08240974744C35FDCA",
+  "sizeBytes": 4742671,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
