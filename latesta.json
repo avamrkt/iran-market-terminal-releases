@@ -1,11 +1,11 @@
 {
-  "versionCode": 18509,
-  "versionName": "1.85.9",
+  "versionCode": 18600,
+  "versionName": "1.86.0",
   "mandatory": false,
-  "notes": "اتصال رول هوشمند به پورتفو مجازی و بهبود رول هوشمند",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.85.9/app-release.apk",
-  "sha256": "396E179B9E7490664603DFFB1C4B0CC349E60289AD5C50A47547B5A0EE093F10",
-  "sizeBytes": 4775443,
+  "notes": "بهبود نمایش در اسکنر استراتژی و حباب لحظه ای و تغییر در رنگهای تم",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.86.0/app-release.apk",
+  "sha256": "D034AE5964D127C8DF67CD297395B48D3E4CDF17DCE8783DBDAFDFA0AF9BAD8E",
+  "sizeBytes": 4808211,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
 }
