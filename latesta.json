@@ -1,10 +1,10 @@
 {
-  "versionCode": 18600,
-  "versionName": "1.86.0",
+  "versionCode": 18601,
+  "versionName": "1.86.1",
   "mandatory": false,
-  "notes": "بهبود نمایش در اسکنر استراتژی و حباب لحظه ای و تغییر در رنگهای تم",
-  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.86.0/app-release.apk",
-  "sha256": "D034AE5964D127C8DF67CD297395B48D3E4CDF17DCE8783DBDAFDFA0AF9BAD8E",
+  "notes": "اضافه شدن چند شاخص جدید به بخش تحلیلگر",
+  "apkUrl": "https://github.com/avamrkt/iran-market-terminal-releases/releases/download/v1.86.1/app-release.apk",
+  "sha256": "C3CBA6C3DDA9797330C189E04E3393BE9F9113F6C07ED7B70B54317661B7ED4E",
   "sizeBytes": 4808211,
   "packageName": "com.avamrkt.iranmarket",
   "minSdk": 24
